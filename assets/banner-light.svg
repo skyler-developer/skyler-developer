@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none" role="img" aria-label="Skyler — Agent engineering and frontend">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="0.45" stop-color="#EEF2FF"/>
+      <stop offset="1" stop-color="#ECFEFF"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="80" y1="140" x2="470" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4338CA"/>
+      <stop offset="0.55" stop-color="#0891B2"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="80" y1="0" x2="250" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="0.6" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.6" cy="1.6" r="1.6" fill="#64748B" opacity="0.14"/>
+    </pattern>
+    <linearGradient id="dotsFade" x1="0" y1="0" x2="700" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="dotsMask">
+      <rect x="0" y="0" width="1280" height="320" fill="url(#dotsFade)"/>
+    </mask>
+    <clipPath id="card">
+      <rect x="1" y="1" width="1278" height="318" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <rect width="1280" height="320" fill="url(#dots)" mask="url(#dotsMask)"/>
+    <ellipse cx="250" cy="40" rx="340" ry="230" fill="url(#glow)"/>
+    <ellipse cx="1060" cy="300" rx="360" ry="240" fill="url(#glow2)"/>
+
+    <!-- left: identity -->
+    <text x="80" y="118" fill="#64748B" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="3">AGENT · FRONTEND · OPEN SOURCE</text>
+    <text x="78" y="192" fill="url(#ink)" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-1">Skyler</text>
+    <rect x="80" y="212" width="164" height="6" rx="3" fill="url(#bar)"/>
+    <text x="80" y="254" fill="#334155" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19">写前端，也把 Agent 塞进真实产品里。</text>
+
+    <!-- pills -->
+    <g font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+      <rect x="80" y="278" width="168" height="26" rx="13" fill="#6366F1" fill-opacity="0.10" stroke="#6366F1" stroke-opacity="0.45"/>
+      <text x="97" y="296" fill="#4338CA">AI-native browser</text>
+
+      <rect x="258" y="278" width="130" height="26" rx="13" fill="#22D3EE" fill-opacity="0.10" stroke="#22D3EE" stroke-opacity="0.45"/>
+      <text x="275" y="296" fill="#0E7490">pi extensions</text>
+
+      <rect x="398" y="278" width="176" height="26" rx="13" fill="#34D399" fill-opacity="0.10" stroke="#34D399" stroke-opacity="0.45"/>
+      <text x="415" y="296" fill="#047857">Electron × React</text>
+    </g>
+  </g>
+
+  <!-- right: terminal -->
+  <g>
+    <rect x="742" y="46" width="474" height="228" rx="14" fill="#FFFFFF" fill-opacity="0.96" stroke="#E2E8F0"/>
+    <path d="M742 78 h474" stroke="#E2E8F0"/>
+    <circle cx="768" cy="62" r="5" fill="#F87171"/>
+    <circle cx="786" cy="62" r="5" fill="#FBBF24"/>
+    <circle cx="804" cy="62" r="5" fill="#34D399"/>
+    <text x="830" y="67" fill="#94A3B8" font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="12">~/skyler-developer — zsh</text>
+
+    <g font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14">
+      <text x="768" y="112" fill="#4338CA">$</text>
+      <text x="786" y="112" fill="#0F172A">gh profile decorate --me</text>
+
+      <text x="768" y="144" fill="#94A3B8">›</text>
+      <text x="786" y="144" fill="#475569">scanning repos ......... 27</text>
+
+      <text x="768" y="176" fill="#94A3B8">›</text>
+      <text x="786" y="176" fill="#475569">top langs ......... TS · Py</text>
+
+      <text x="768" y="208" fill="#059669">✓</text>
+      <text x="786" y="208" fill="#047857">README.md written</text>
+
+      <text x="768" y="240" fill="#059669">✓</text>
+      <text x="786" y="240" fill="#047857">pushed to main</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1278" height="318" rx="18" fill="none" stroke="#E2E8F0"/>
+</svg>

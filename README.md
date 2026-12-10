@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Skyler — Agent 前端开发" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg" />
+    <img src="./assets/banner-light.svg" width="100%" alt="Skyler — Agent 前端开发" />
+  </picture>
 </div>
 
 <div align="center">
@@ -90,10 +93,13 @@ const skyler = {
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=skyler-developer&show_icons=true&hide_border=true&rank_icon=github&bg_color=0A0F1F&title_color=67E8F9&icon_color=34D399&text_color=C7D2E5&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=skyler-developer&layout=compact&hide_border=true&bg_color=0A0F1F&title_color=67E8F9&text_color=C7D2E5&langs_count=8&card_width=380" alt="Top Languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=skyler-developer&theme=tokyonight&hide_border=true&background=0A0F1F&stroke=2A3A57&ring=22D3EE&fire=34D399&currStreakLabel=67E8F9&sideLabels=C7D2E5&dates=64748B" />
+  <img width="80%" src="https://streak-stats.demolab.com?user=skyler-developer&theme=default&hide_border=true&background=FFFFFF&stroke=E2E8F0&ring=0891B2&fire=059669&currStreakLabel=0891B2&sideLabels=334155&dates=94A3B8" alt="GitHub Streak" />
+</picture>
 
-<img width="72%" src="https://streak-stats.demolab.com?user=skyler-developer&theme=tokyonight&hide_border=true&background=0A0F1F&stroke=2A3A57&ring=22D3EE&fire=34D399&currStreakLabel=67E8F9" alt="GitHub Streak" />
+<br /><br />
+
 
 <img src="https://img.shields.io/github/followers/skyler-developer?style=flat-square&logo=github&label=Followers&color=6366F1" alt="Followers" />
 <img src="https://img.shields.io/github/stars/skyler-developer?style=flat-square&label=Stars&color=FBBF24" alt="Stars" />
