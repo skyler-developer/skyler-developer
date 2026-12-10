@@ -90,10 +90,14 @@ const skyler = {
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=skyler-developer&theme=tokyonight&hide_border=true&background=0A0F1F&stroke=2A3A57&ring=22D3EE&fire=34D399&currStreakLabel=67E8F9" alt="GitHub Streak" width="60%" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=skyler-developer&show_icons=true&hide_border=true&rank_icon=github&bg_color=0A0F1F&title_color=67E8F9&icon_color=34D399&text_color=C7D2E5&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=skyler-developer&layout=compact&hide_border=true&bg_color=0A0F1F&title_color=67E8F9&text_color=C7D2E5&langs_count=8&card_width=380" alt="Top Languages" />
+
+<img width="72%" src="https://streak-stats.demolab.com?user=skyler-developer&theme=tokyonight&hide_border=true&background=0A0F1F&stroke=2A3A57&ring=22D3EE&fire=34D399&currStreakLabel=67E8F9" alt="GitHub Streak" />
 
 <img src="https://img.shields.io/github/followers/skyler-developer?style=flat-square&logo=github&label=Followers&color=6366F1" alt="Followers" />
 <img src="https://img.shields.io/github/stars/skyler-developer?style=flat-square&label=Stars&color=FBBF24" alt="Stars" />
+<img src="https://img.shields.io/badge/%E8%B4%A1%E7%8C%AE-158%2B-34D399?style=flat-square" alt="Contributions" />
 
 </div>
 
