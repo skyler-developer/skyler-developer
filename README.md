@@ -74,7 +74,7 @@ const skyler = {
 
 ---
 
-## 🚀 精选项目
+## 🚀 我的项目
 
 | 项目 | 它是干什么的 | 亮点 |
 | :-- | :-- | :-- |
@@ -82,10 +82,50 @@ const skyler = {
 | **[pi-doc-reader](https://github.com/skyler-developer/pi-doc-reader)** | pi 扩展：`read` 工具直接读 PDF / DOCX / XLSX / PPTX，扫描 PDF 转页面图像 | `pi extension` `文档解析` |
 | **[React-CLI](https://github.com/skyler-developer/React-CLI)** | 比官方 CRA 性能更好的 React 应用脚手架 | <img src="https://img.shields.io/github/stars/skyler-developer/React-CLI?style=flat-square&color=FBBF24&label=%E2%AD%90" alt="stars" /> |
 | **[flash-outfit](https://github.com/skyler-developer/flash-outfit)** | 闪搭小程序 · 穿搭工具 | `小程序` `TypeScript` |
-| **[student-services](https://github.com/skyler-developer/student-services)** | 河南工业大学教务服务的二次开发 | `JavaScript` `爬虫` |
-| **[Skyler-Blog](https://github.com/skyler-developer/Skyler-Blog)** | 个人博客 | `React` `Node.js` |
 
-<sub>还参与过 <a href="https://github.com/vastsa/PI-Desktop">PI-Desktop</a>（Electron + Rust，本地优先 AI 编码桌面端）与 <a href="https://github.com/Tencent-Hunyuan/Hy-Memory">Hy-Memory</a> 的 PR。</sub>
+---
+
+## 🌍 开源贡献（上游 PR）
+
+我不只写自己的仓库，也在别人的开源项目里抠 bug。目前 **22 个 PR，9 个已合并**，集中在下面三个上游项目。
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Merged_PR-9-34D399?style=flat-square&logo=git&logoColor=white" alt="Merged PRs" />
+<img src="https://img.shields.io/badge/Upstream-3_repos-6366F1?style=flat-square&logo=github&logoColor=white" alt="Upstream repos" />
+
+</div>
+
+### 🖥️ [vastsa/PI-Desktop](https://github.com/vastsa/PI-Desktop) · 本地优先的 AI 编码桌面端（Electron + Rust，8.5k ⭐）
+
+桌面端是 Agent 的「手和脚」，我在这里主要修 **跨平台窗口行为、MCP 协议一致性、任务状态同步** 这类只在真实使用中才暴露的问题。**10 个 PR，7 个已合并**（+1724 / −640，改动 73 个文件）：
+
+| PR | 修了什么 | 规模 |
+| :-- | :-- | :-- |
+| **[#2790](https://github.com/vastsa/PI-Desktop/pull/2790)** | 远端 plan 产物能在只读工作区预览里正常打开，不再白屏 | +203 −10 · 7 files |
+| **[#2737](https://github.com/vastsa/PI-Desktop/pull/2737)** | 超出并发上限被悄悄跳过的 MCP server，现在会显式提示出来 | +346 −11 · 17 files |
+| **[#2634](https://github.com/vastsa/PI-Desktop/pull/2634)** | tasks 徽章与任务行改为跟随实时状态，不再是过期快照（含旧状态机清理） | +415 −545 · 23 files |
+| **[#2420](https://github.com/vastsa/PI-Desktop/pull/2420)** | Windows 丢失 `maximized` 标记导致窗口切换按钮失效 → 自动恢复 | +364 −4 |
+| **[#2568](https://github.com/vastsa/PI-Desktop/pull/2568)** | 没有候选模型时，图像生成那一行不再整行消失 | +243 −57 |
+| **[#2769](https://github.com/vastsa/PI-Desktop/pull/2769)** | MCP 请求允许用户自定义 header 覆盖内置协议版本 | +57 −3 |
+| **[#2786](https://github.com/vastsa/PI-Desktop/pull/2786)** | Windows 托盘图标按主显示器 DPI 缩放，高分屏不再糊 | +96 −10 |
+
+### 🧠 [Tencent-Hunyuan/Hy-Memory](https://github.com/Tencent-Hunyuan/Hy-Memory) · 腾讯混元的记忆框架（Python，2.1k ⭐）
+
+在这里主要啃 **存储与并发**：SQLite WAL 镜像、Qdrant 客户端生命周期、BM25 降级策略。
+
+- **[#431](https://github.com/Tencent-Hunyuan/Hy-Memory/pull/431)** ✅ 已合并 — 浏览器 Console 连不上时，不再把错误算到 host 头上，指向真正的成因
+- **[#550](https://github.com/Tencent-Hunyuan/Hy-Memory/pull/550)** 🚧 评审中 — SQLite WAL 镜像改为直接 clone，而不是整份重写
+- **[#457](https://github.com/Tencent-Hunyuan/Hy-Memory/pull/457)** 🚧 评审中 — 让本地 Qdrant 的并发 `close()` 变成一次真正的屏障
+- **[#458](https://github.com/Tencent-Hunyuan/Hy-Memory/pull/458)** 🚧 评审中 — encoder 不可用时对 BM25 写入做优雅降级
+
+另有 4 个 PR 在评审队列（#494 / #480 / #443 / #429），都是「小切口、可复现」的修复。
+
+### 📄 [reactnativecn/react-native-website](https://github.com/reactnativecn/react-native-website)
+
+- **[#858](https://github.com/reactnativecn/react-native-website/pull/858)** ✅ 已合并 — 修正 `ram-bundles-inline-requires` 中文文档的过期说明
+
+<sub>PR 列表与数字通过 GitHub API 拉取，链接点进去就是代码。</sub>
 
 ---
 
