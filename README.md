@@ -36,38 +36,38 @@ const skyler = {
 
 ## 🧰 技术栈
 
+> 主线是 **Agent 工程**：协议、上下文、工具调用；前端与桌面端是底子。
+
 <div>
+
+**AI / Agent**
+
+<img src="https://img.shields.io/badge/Agent_Harness-4F46E5?style=flat-square" alt="Agent Harness" />
+<img src="https://img.shields.io/badge/MCP_%E5%8D%8F%E8%AE%AE-6366F1?style=flat-square" alt="MCP" />
+<img src="https://img.shields.io/badge/Tool_Calling-22D3EE?style=flat-square" alt="Tool Calling" />
+<img src="https://img.shields.io/badge/%E4%B8%8A%E4%B8%8B%E6%96%87%E5%B7%A5%E7%A8%8B-8B5CF6?style=flat-square" alt="上下文工程" />
+<img src="https://img.shields.io/badge/RAG_%E4%B8%8E%E8%AE%B0%E5%BF%86_Qdrant-0EA5E9?style=flat-square" alt="RAG 与记忆" />
+<img src="https://img.shields.io/badge/%E6%B5%8F%E8%A7%88%E5%99%A8%E8%87%AA%E5%8A%A8%E5%8C%96-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="浏览器自动化" />
+<img src="https://img.shields.io/badge/%E6%96%87%E6%A1%A3%E8%A7%A3%E6%9E%90-FF6B6B?style=flat-square" alt="文档解析" />
+<img src="https://img.shields.io/badge/LLM_%E6%8E%A5%E5%85%A5-F59E0B?style=flat-square&logo=openai&logoColor=white" alt="LLM 接入" />
 
 **语言**
 
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
 
 **前端 / 客户端**
 
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-<img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux Toolkit" />
 <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
-<img src="https://img.shields.io/badge/%E5%B0%8F%E7%A8%8B%E5%BA%8F-07C160?style=flat-square&logo=wechat&logoColor=white" alt="小程序" />
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-
-**AI / Agent**
-
-<img src="https://img.shields.io/badge/LLM_%E5%BA%94%E7%94%A8-6366F1?style=flat-square&logo=openai&logoColor=white" alt="LLM" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/LangGraph-FF6B6B?style=flat-square&logoColor=white" alt="LangGraph" />
-<img src="https://img.shields.io/badge/Tool_Calling-22D3EE?style=flat-square&logoColor=white" alt="Tool Calling" />
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+<img src="https://img.shields.io/badge/%E5%B0%8F%E7%A8%8B%E5%BA%8F-07C160?style=flat-square&logo=wechat&logoColor=white" alt="小程序" />
 
 **工程化**
 
 <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
 <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black" alt="Webpack" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
 
 </div>
