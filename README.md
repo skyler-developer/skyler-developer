@@ -26,7 +26,7 @@ const skyler = {
 };
 ```
 
-- 🔭 主力在打磨 **[PI 浏览器（OpenAgentBrowser）](https://github.com/skyler-developer/OpenAgentBrowser)** —— 开源 AI 原生浏览器：说一个目标，它带着你的登录态跨网页、跨本地文件把活干完，最后交付可下载的结果。
+- 🔭 主力在打磨 **[PI 浏览器](https://github.com/skyler-developer/pibrowser)** —— 开源 AI 原生浏览器：说一个目标，它带着你的登录态跨网页、跨本地文件把活干完，最后交付可下载的结果。
 - 🧩 维护 **[pi-doc-reader](https://github.com/skyler-developer/pi-doc-reader)** —— pi 扩展，让 `read` 工具直接吃下 PDF / DOCX / XLSX / PPTX，扫描版 PDF 也能转成页面图像。
 - 🧱 也在给 **[PI-Desktop](https://github.com/vastsa/PI-Desktop)**（本地优先的 AI 编码桌面端）和 **[Hy-Memory](https://github.com/Tencent-Hunyuan/Hy-Memory)** 提 PR。
 - 🛠 关心的事：Agent 工程化、浏览器自动化、React 性能与交互细节。
@@ -78,7 +78,7 @@ const skyler = {
 
 | 项目 | 它是干什么的 | 亮点 |
 | :-- | :-- | :-- |
-| **[PI 浏览器（OpenAgentBrowser）](https://github.com/skyler-developer/OpenAgentBrowser)** | 开源 AI 原生浏览器：描述目标，它跨网页与本地文件完成任务并交付可下载结果 | `AI Agent` `Playwright` `TypeScript` |
+| **[PI 浏览器](https://github.com/skyler-developer/pibrowser)** | 开源 AI 原生浏览器：描述目标，它跨网页与本地文件完成任务并交付可下载结果 | `AI Agent` `Playwright` `TypeScript` |
 | **[pi-doc-reader](https://github.com/skyler-developer/pi-doc-reader)** | pi 扩展：`read` 工具直接读 PDF / DOCX / XLSX / PPTX，扫描 PDF 转页面图像 | `pi extension` `文档解析` |
 | **[React-CLI](https://github.com/skyler-developer/React-CLI)** | 基于 Webpack 的 React 脚手架：HMR、缓存、多进程与 Tree Shaking 等构建优化 | `Webpack` `React` `构建优化` |
 | **[flash-outfit](https://github.com/skyler-developer/flash-outfit)** | 闪搭 · 按距离找活动搭子的小程序：发布请求、申请加入、审批成组 | `Taro` `React` `NestJS` |
