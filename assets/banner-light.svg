@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none" role="img" aria-label="Skyler — Agent engineering and frontend">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none" role="img" aria-label="Skyler — Agent full-stack developer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#F8FAFC"/>
@@ -45,10 +45,10 @@
     <ellipse cx="1060" cy="300" rx="360" ry="240" fill="url(#glow2)"/>
 
     <!-- left: identity -->
-    <text x="80" y="118" fill="#64748B" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="3">AGENT · FRONTEND · OPEN SOURCE</text>
+    <text x="80" y="118" fill="#64748B" font-family="SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="3">AGENT · FULL-STACK · OPEN SOURCE</text>
     <text x="78" y="192" fill="url(#ink)" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-1">Skyler</text>
     <rect x="80" y="212" width="164" height="6" rx="3" fill="url(#bar)"/>
-    <text x="80" y="254" fill="#334155" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19">写前端，也把 Agent 塞进真实产品里。</text>
+    <text x="80" y="254" fill="#334155" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19">做全栈，也把 Agent 塞进真实产品里。</text>
 
     <!-- pills -->
     <g font-family="SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
