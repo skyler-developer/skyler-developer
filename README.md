@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg" />
-    <img src="./assets/banner-light.svg" width="100%" alt="Skyler — Agent 前端开发" />
+    <img src="./assets/banner-light.svg" width="100%" alt="Skyler — Agent 全栈开发者" />
   </picture>
 </div>
 
@@ -19,9 +19,9 @@
 
 ```ts
 const skyler = {
-  role: ["Agent 开发", "前端工程"],
+  role: "Agent 全栈开发者",
   base: "China",
-  now: "把浏览器和桌面端做成 Agent 的手和脚",
+  now: "让 Agent 贯通浏览器、服务端与桌面端",
   believe: "能跑 ≠ 好用，工程化才是分水岭",
 };
 ```
@@ -29,14 +29,14 @@ const skyler = {
 - 🔭 主力在打磨 **[PI 浏览器](https://github.com/skyler-developer/pibrowser)** —— 开源 AI 原生浏览器：说一个目标，它带着你的登录态跨网页、跨本地文件把活干完，最后交付可下载的结果。
 - 🧩 维护 **[pi-doc-reader](https://github.com/skyler-developer/pi-doc-reader)** —— pi 扩展，让 `read` 工具直接吃下 PDF / DOCX / XLSX / PPTX，扫描版 PDF 也能转成页面图像。
 - 🧱 也在给 **[PI-Desktop](https://github.com/vastsa/PI-Desktop)**（本地优先的 AI 编码桌面端）和 **[Hy-Memory](https://github.com/Tencent-Hunyuan/Hy-Memory)** 提 PR。
-- 🛠 关心的事：Agent 工程化、浏览器自动化、React 性能与交互细节。
+- 🛠 关心的事：Agent 工程化、全栈架构、浏览器自动化，以及 React 性能与交互细节。
 - 💬 想聊合作 / 提 issue / 纯交流都欢迎，邮箱和掘金都在上面。
 
 ---
 
 ## 🧰 技术栈
 
-> 主线是 **Agent 工程**：协议、上下文、工具调用；前端与桌面端是底子。
+> 主线是 **Agent 工程**：协议、上下文、工具调用；前端、后端与桌面端贯通。
 
 <div>
 
