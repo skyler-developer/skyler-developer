@@ -40,7 +40,7 @@ const skyler = {
 
 <div>
 
-**AI / Agent**
+**AI**
 
 <img src="https://img.shields.io/badge/Agent_Harness-4F46E5?style=flat-square" alt="Agent Harness" />
 <img src="https://img.shields.io/badge/MCP_%E5%8D%8F%E8%AE%AE-6366F1?style=flat-square" alt="MCP" />
@@ -51,24 +51,10 @@ const skyler = {
 <img src="https://img.shields.io/badge/%E6%96%87%E6%A1%A3%E8%A7%A3%E6%9E%90-FF6B6B?style=flat-square" alt="文档解析" />
 <img src="https://img.shields.io/badge/LLM_%E6%8E%A5%E5%85%A5-F59E0B?style=flat-square&logo=openai&logoColor=white" alt="LLM 接入" />
 
-**语言**
+**工程**
 
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-
-**前端 / 客户端**
-
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-<img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/%E5%B0%8F%E7%A8%8B%E5%BA%8F-07C160?style=flat-square&logo=wechat&logoColor=white" alt="小程序" />
-
-**工程化**
-
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-<img src="https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black" alt="Webpack" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+- **前端**：TypeScript · JavaScript · React · Electron · 小程序 · Vite · Webpack
+- **后端**：Node.js · Python · FastAPI · NestJS
 
 </div>
 
