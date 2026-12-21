@@ -78,21 +78,27 @@ const skyler = {
 
 ## 🌍 开源贡献（上游 PR）
 
-我不只写自己的仓库，也在别人的开源项目里抠 bug。目前共 **26 个 PR，9 个已合并**（截至 2026-12-15）：下面三个上游项目占 24 个，krahets/hello-algo 另有 2 个已关闭未合并 PR。
+我不只写自己的仓库，也在别人的开源项目里抠 bug。目前共 **33 个 PR，15 个已合并**（截至 2026-12-21）：下面三个上游项目占 31 个，krahets/hello-algo 另有 2 个已关闭未合并 PR。
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Merged_PR-9-34D399?style=flat-square&logo=git&logoColor=white" alt="Merged PRs" />
+<img src="https://img.shields.io/badge/Merged_PR-15-34D399?style=flat-square&logo=git&logoColor=white" alt="Merged PRs" />
 <img src="https://img.shields.io/badge/Upstream-4_repos-6366F1?style=flat-square&logo=github&logoColor=white" alt="Upstream repos" />
 
 </div>
 
 ### 🖥️ [vastsa/PI-Desktop](https://github.com/vastsa/PI-Desktop) · 本地优先的 AI 编码桌面端（Electron + Rust，8.6k ⭐）
 
-桌面端是 Agent 的「手和脚」，我在这里主要修 **跨平台窗口行为、MCP 协议一致性、任务状态同步** 这类只在真实使用中才暴露的问题。**14 个 PR，7 个已合并**（+1724 / −640，改动 73 个文件）；另有 4 个评审中（#2875 / #2881 / #2927 / #2934）、3 个已关闭未合并：
+桌面端是 Agent 的「手和脚」，我在这里主要修 **跨平台窗口行为、MCP 协议一致性、任务状态同步** 这类只在真实使用中才暴露的问题。**20 个 PR，13 个已合并**（+3839 / −712，改动 104 个文件）；另有 2 个评审中（#2881 / #2927）、5 个已关闭未合并：
 
 | PR | 修了什么 | 规模 |
 | :-- | :-- | :-- |
+| **[#3047](https://github.com/vastsa/PI-Desktop/pull/3047)** | 页面发起的登录弹窗（如 Figma 的 Google 登录）在内嵌浏览器里能真正打开并回传结果，不再被转成独立标签后停在空白回调页 | +819 −13 · 10 files |
+| **[#2971](https://github.com/vastsa/PI-Desktop/pull/2971)** | Composer 圆形控件里的加载指示器居中显示，不再被全局 `margin-left: auto` 推到右侧 | +117 −9 · 3 files |
+| **[#2934](https://github.com/vastsa/PI-Desktop/pull/2934)** | hashline 已展示行来源持久化到磁盘，切换工作区或重启后 `Edit` 不再误报 `EDIT_LINES_UNSEEN` | +926 −46 · 9 files |
+| **[#2875](https://github.com/vastsa/PI-Desktop/pull/2875)** | Composer 被挤压时工具栏控件不再重叠、文案不再竖排换行（窄窗口 / 大字号） | +33 −3 · 5 files |
+| **[#2940](https://github.com/vastsa/PI-Desktop/pull/2940)** | 插件 host 桥接透传 `planSafeActions`，子进程插件在 Plan / Goal 模式下不再被误判无权限 | +110 −0 · 2 files |
+| **[#2937](https://github.com/vastsa/PI-Desktop/pull/2937)** | 修复畸形 void HTML 标签（如 `<input.json>`）导致的 Markdown 面板崩溃 | +110 −1 · 2 files |
 | **[#2790](https://github.com/vastsa/PI-Desktop/pull/2790)** | 远端 plan 产物能在只读工作区预览里正常打开，不再白屏 | +203 −10 · 7 files |
 | **[#2737](https://github.com/vastsa/PI-Desktop/pull/2737)** | 超出并发上限被悄悄跳过的 MCP server，现在会显式提示出来 | +346 −11 · 17 files |
 | **[#2634](https://github.com/vastsa/PI-Desktop/pull/2634)** | tasks 徽章与任务行改为跟随实时状态，不再是过期快照（含旧状态机清理） | +415 −545 · 23 files |
@@ -109,6 +115,7 @@ const skyler = {
 - **[#550](https://github.com/Tencent-Hunyuan/Hy-Memory/pull/550)** 🚧 评审中 — SQLite WAL 镜像改为直接 clone，而不是整份重写
 - **[#457](https://github.com/Tencent-Hunyuan/Hy-Memory/pull/457)** 🚧 评审中 — 让本地 Qdrant 的并发 `close()` 变成一次真正的屏障
 - **[#458](https://github.com/Tencent-Hunyuan/Hy-Memory/pull/458)** 🚧 评审中 — encoder 不可用时对 BM25 写入做优雅降级
+- **[#573](https://github.com/Tencent-Hunyuan/Hy-Memory/pull/573)** 🚧 评审中 — 重排后的 DSH 受管块也能读回一致结果，重启 DSH 不再反复误报 `managed_config_changed`
 
 另有 4 个 PR 在评审队列（#494 / #480 / #443 / #429），都是「小切口、可复现」的改动；还有 1 个已关闭未合并 PR（#460）。
 
@@ -116,7 +123,7 @@ const skyler = {
 
 - **[#858](https://github.com/reactnativecn/react-native-website/pull/858)** ✅ 已合并 — 修正 `ram-bundles-inline-requires` 中文文档的过期说明
 
-<sub>PR 数据截至 2026-12-15，通过 GitHub API 拉取；链接点进去就是代码。</sub>
+<sub>PR 数据截至 2026-12-21，通过 GitHub API 拉取；链接点进去就是代码。</sub>
 
 ---
 
